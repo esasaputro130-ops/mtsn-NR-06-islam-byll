@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluasi UTS</title>
+  <style>
+    body {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e3f2fd 0%, #f0f8ff 50%, #e8f5e8 100%);
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(76, 175, 80, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(33, 150, 243, 0.1) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .container { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .islamic-ornament {
+      position: absolute;
+      font-size: 24px;
+      color: rgba(76, 175, 80, 0.3);
+      animation: float 3s ease-in-out infinite;
+    }
+    .ornament-left  { left: 10%; top: 50%; animation-delay: 0s; }
+    .ornament-right { right: 10%; top: 50%; animation-delay: 1.5s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-8px); }
+    }
+
+    .page-title {
+      font-size: 2.3rem;
+      font-weight: bold;
+      background: linear-gradient(45deg, #2196F3, #4CAF50);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin: 5px 0 10px;
+    }
+    .arabic-title {
+      font-size: 2rem;
+      font-family: 'Times New Roman', serif;
+      direction: rtl;
+      color: #4CAF50;
+      margin-top: 5px;
+    }
+    .subtitle {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      border: 1px solid rgba(33,150,243,0.15);
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-icon {
+      font-size: 1.5rem;
+    }
+    .card-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #1976D2;
+    }
+    .card-body {
+      font-size: 0.98rem;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    .list {
+      padding-left: 18px;
+      margin: 6px 0;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: rgba(33,150,243,0.1);
+      color: #1976D2;
+      margin-right: 4px;
+      margin-bottom: 4px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.98rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #2196F3, #1976D2);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(33,150,243,0.4);
+      transition: all 0.25s ease;
+      text-decoration: none;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(33,150,243,0.5);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 10px 24px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #FF9800, #F57C00);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(255,152,0,0.4);
+      transition: all 0.25s ease;
+    }
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 11px 26px rgba(255,152,0,0.5);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 25px;
+    }
+    .note {
+      font-size: 0.85rem;
+      color: #777;
+    }
+
+    @media (max-width: 768px) {
+      .page-title { font-size: 1.8rem; }
+      .arabic-title { font-size: 1.6rem; }
+      .card { padding: 16px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="islamic-ornament ornament-left">☪</div>
+      <h1 class="page-title">Evaluasi Tengah Semester (UTS)</h1>
+      <div class="arabic-title">اِخْتِبَارُ نِهَايَةِ الْوَحْدَةِ (نِصْفُ السَّنَةِ)</div>
+      <p class="subtitle">
+        Halaman ini digunakan untuk pelaksanaan <b>ulangan tengah semester</b> materi Bahasa Arab.
+      </p>
+      <div class="islamic-ornament ornament-right">☪</div>
+    </header>
+
+    <!-- PETUNJUK -->
+    <section class="card">
+      <div class="card-header">
+        <span class="card-icon">📌</span>
+        <h2 class="card-title">Petunjuk Pelaksanaan UTS</h2>
+      </div>
+      <div class="card-body">
+        <ol class="list">
+          <li>Bacalah setiap soal dengan teliti sebelum menjawab.</li>
+          <li>Kerjakan soal pilihan ganda sesuai perintah.</li>
+          <li>Gunakan waktu yang tersedia dengan sebaik-baiknya.</li>
+          <li>Dilarang bekerja sama atau menyalin jawaban teman.</li>
+          <li>Pastikan menekan tombol <b>Kirim / Submit</b> </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- KISI-KISI / CAKUPAN -->
+    <section class="card">
+      <div class="card-header">
+        <span class="card-icon">🧩</span>
+        <h2 class="card-title">Cakupan Materi UTS</h2>
+      </div>
+      <div class="card-body">
+        <p>UTS ini mencakup beberapa kompetensi berikut (sesuaikan dengan bab yang sudah diajarkan):</p>
+        <p>
+          <span class="badge">Bab 1 – Kosa Kata - Hiwar</span>
+          <span class="badge">Bab 2 – Kosa Kata - Hiwar</span>
+          <span class="badge">Bab 3 – kosa kata - Hiwar</span>
+          </span>
+          <!-- Tinggal tambah / kurangi sesuai kebutuhan -->
+        </p>
+        <ul class="list">
+          <li>Mengenal dan memahami kosa kata (المفردات) yang telah dipelajari.</li>
+          <li>Memahami kaidah dasar (القواعد) yang muncul di tiap bab.</li>
+          <li>Membaca dan memahami teks qira'ah sederhana.</li>
+          <li>Memahami isi hiwar (percakapan) dan merespon dengan benar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LINK UJIAN (GOOGLE FORM / WORDWALL DLL) -->
+    <section class="card">
+      <div class="card-header">
+        <span class="card-icon">📝</span>
+        <h2 class="card-title">Link Ujian UTS</h2>
+      </div>
+      <div class="card-body">
+        <p>
+          Silakan klik tombol di bawah ini untuk mulai mengerjakan <b>UTS Bahasa Arab</b>.
+        </p>
+        <p class="note">
+          
+        </p>
+        <a
+          href="https://forms.gle/BkY4aCjem3VS7akQ7"
+          target="_blank"
+          class="btn-primary"
+        >
+          🚀 Mulai UTS Sekarang
+        </a>
+      </div>
+    </section>
+
+    <!-- NILAI / REKAP (OPSIONAL) -->
+    <section class="card">
+      <div class="card-header">
+        <span class="card-icon">📊</span>
+        <h2 class="card-title">Rekap & Penilaian (opsional)</h2>
+      </div>
+      <div class="card-body">
+        <p>
+          Di bagian ini guru dapat menambahkan:
+        </p>
+        <ul class="list">
+          <li>Link ke rekap nilai (misalnya Google Spreadsheet).</li>
+          <li>Gambar grafik nilai atau tabel rangkuman.</li>
+          <li>Keterangan KKM dan kriteria ketuntasan belajar.</li>
+        </ul>
+        <p class="note">
+          Bisa ditambahkan manual nanti sesuai kebutuhan guru.
+        </p>
+      </div>
+    </section>
+
+    <!-- TOMBOL KEMBALI -->
+    <div class="footer">
+      <button class="btn-secondary" onclick="backToHome()">🏠 Kembali ke Menu Utama</button>
+      <p class="note" style="margin-top:8px;">
+        Pastikan seluruh siswa sudah mengerjakan sebelum halaman ditutup.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function playClickSound() {
+      try {
+        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+        osc.connect(gain);
+        gain.connect(audioContext.destination);
+        osc.frequency.setValueAtTime(900, audioContext.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(450, audioContext.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.12, audioContext.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+        osc.start();
+        osc.stop(audioContext.currentTime + 0.12);
+      } catch (e) {}
+    }
+
+    function backToHome() {
+      playClickSound();
+      window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>
